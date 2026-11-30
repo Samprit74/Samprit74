@@ -1,7 +1,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="banner.gif" width="100%" height="190" alt="Samprit Roy Banner"/>
+  <img src="banner.gif" width="100%" height="240" alt="Samprit Roy Banner"/>
 </div>
 
 <!-- <br/> -->
